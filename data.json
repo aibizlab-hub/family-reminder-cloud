@@ -1601,6 +1601,13 @@
         "p256dh": "BCpfpsouadlr2cG4ti9C_wni46-_wxGRP8loXsgo8q_Ke7p4RjSAWdqkZ3Igllwsjs-eHp_mL35R9bjJVl8FaXw",
         "auth": "hUp-UBbbEkSwdJmrFeOOxQ"
       }
+    },
+    {
+      "endpoint": "https://web.push.apple.com/QGNmVPoyKuSAcg2k1_p5SHplCa-8RoAU6DJ3Ev_IaK96WyZdHlwc4hd8qHNvk_5vq131gEVCktklKU6hGO_CQZIfbgu3RBZfmTpzwIeuyD7ny4H4NrJAdP_-y-vA1w7d3M_k8qq9Ob7d3FwPtG7CZTchx0_73mDpFfv81FfTfD8",
+      "keys": {
+        "p256dh": "BO6CfFZoaUi4VbzuLO3S2SQhJZETauaaLtjVnESXIawxmJXKjT8ijHzC2JJD-4r-tWVKhtGiajF6_4xGZZS4uok",
+        "auth": "ckAOEHVLxAeOZf2Y1ZZLcw"
+      }
     }
   ]
 }
