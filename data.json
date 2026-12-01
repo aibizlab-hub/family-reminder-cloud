@@ -166,6 +166,74 @@
       ],
       "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
       "repeat": "none"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r179610815610576a",
+      "name": "家教會統籌：幼稚園部辦理入學手續 (ACKI) 第1日/3日",
+      "date": "2027-03-16",
+      "time": "08:45",
+      "note": "J2・Kaka & Ken 共同統籌。活動時間 8:45-11:30／13:15-16:00。統籌早15分鐘到，向校務處取義工帶。來源：PTA統籌活動.pdf 附件2"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r1796108156105ead",
+      "name": "家教會統籌：幼稚園部辦理入學手續 (ACKI) 第2日/3日",
+      "date": "2027-03-17",
+      "time": "08:45",
+      "note": "J2・16-18/3 連續三日。今日記得點名、核對義工帶編號。"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r1796108156105h2j",
+      "name": "家教會統籌：幼稚園部辦理入學手續 (ACKI) 第3日/3日",
+      "date": "2027-03-18",
+      "time": "08:45",
+      "note": "J2・最後一日。完結後影義工相、電子本發去常務委員會群組、正本入 PTA 櫃。"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r1796108156105om1",
+      "name": "家教會統籌：國際文化日",
+      "date": "2027-04-22",
+      "time": "09:00",
+      "note": "K1・Sa & Ken 共同統籌。時間待定：上午／下午／全日（見原 PDF 附件2）。"
     }
   ],
   "birthdays": [
