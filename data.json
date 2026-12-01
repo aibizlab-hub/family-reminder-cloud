@@ -234,6 +234,74 @@
       "date": "2027-04-22",
       "time": "09:00",
       "note": "K1・Sa & Ken 共同統籌。時間待定：上午／下午／全日（見原 PDF 附件2）。"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r1796112247468uv1",
+      "name": "家教會統籌：J2 入學手續・收義工名單（校方）",
+      "date": "2027-02-16",
+      "time": "09:00",
+      "note": "活動前一個月：校方將報名名單、活動資訊發放予主席(JP)、副主席(KG)及活動統籌。收到後按抽籤次序聯絡家長義工、開活動群組、整點名表。若校方冇俾名單，主動搵梁傳道。活動 16-18/3。來源：PTA統籌活動.pdf 工作流程第4-7步"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r1796112247468kno",
+      "name": "家教會統籌：J2 入學手續・交最終名單（活動前3日）",
+      "date": "2027-03-13",
+      "time": "09:00",
+      "note": "工作流程第8步：最終名單須於活動前3日交予梁傳道及「2026-2028 年度崇真家教會常務委員會群組」。活動 16-18/3。"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r1796112247468vmb",
+      "name": "家教會統籌：K1 國際文化日・收義工名單（校方）",
+      "date": "2027-03-22",
+      "time": "09:00",
+      "note": "活動前一個月：校方發放報名名單及活動資訊。收到後聯絡家長義工、開群組、整點名表。活動 22/4。"
+    },
+    {
+      "category": "school",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "repeat": "none",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "memberId": "ken",
+      "id": "r1796112247468vo7",
+      "name": "家教會統籌：K1 國際文化日・交最終名單（活動前3日）",
+      "date": "2027-04-19",
+      "time": "09:00",
+      "note": "工作流程第8步：最終名單須於活動前3日交予梁傳道及常務委員會群組。活動 22/4。"
     }
   ],
   "birthdays": [
