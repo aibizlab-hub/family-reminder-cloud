@@ -1618,7 +1618,8 @@
       "keys": {
         "p256dh": "BO6CfFZoaUi4VbzuLO3S2SQhJZETauaaLtjVnESXIawxmJXKjT8ijHzC2JJD-4r-tWVKhtGiajF6_4xGZZS4uok",
         "auth": "ckAOEHVLxAeOZf2Y1ZZLcw"
-      }
+      },
+      "caregiver": "KEN"
     }
   ]
 }
