@@ -302,6 +302,23 @@
       "date": "2027-04-19",
       "time": "09:00",
       "note": "工作流程第8步：最終名單須於活動前3日交予梁傳道及常務委員會群組。活動 22/4。"
+    },
+    {
+      "id": "r20261205lukhingtau",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "name": "陸慶濤面試/入學（仔）",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "category": "special",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN",
+        "EPPIE"
+      ],
+      "note": "來源：EPPIE WhatsApp 交帶。11/24 提「5/12 陸慶濤」、12/1 提「星期六仲要in陸慶濤」，小朋友當日要戴口罩（爸爸感冒）。地址：保良局陸慶濤小學，新界將軍澳寶林邨（電話 2701 0011，資料來源學校官網 plklht.edu.hk）。具體時間 EPPIE 無講，09:00 只作提醒佔位，待向 EPPIE 確認。",
+      "repeat": "none"
     }
   ],
   "birthdays": [
@@ -1580,7 +1597,8 @@
       "r20261111002pub",
       "r20261111003pub",
       "r20261111004pub",
-      "r20261111005pub"
+      "r20261111005pub",
+      "r20261205lukhingtau"
     ]
   },
   "pendingMessages": [],
