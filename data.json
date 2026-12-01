@@ -1594,5 +1594,13 @@
     "global": 0
   },
   "digestSentDate": "2026-12-01",
-  "pushSubscriptions": []
+  "pushSubscriptions": [
+    {
+      "endpoint": "https://web.push.apple.com/QANaD9mkiheC0NtK4lfwiZQwZsdkWpYOTHdzxkGdL82dGYY63falOzRLXWQEAclFzC_7Q1qS6AmBR4p7lJ7UIzAkxiFHyfGDJS3x2DhnlpoiU5_VJ1S71-L0Bm3dfh8tMIRjhSYVGywWO-zhDaHdJc86itu0P6_tYf2XvYKNtcc",
+      "keys": {
+        "p256dh": "BCpfpsouadlr2cG4ti9C_wni46-_wxGRP8loXsgo8q_Ke7p4RjSAWdqkZ3Igllwsjs-eHp_mL35R9bjJVl8FaXw",
+        "auth": "hUp-UBbbEkSwdJmrFeOOxQ"
+      }
+    }
+  ]
 }
