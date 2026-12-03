@@ -1613,14 +1613,5 @@
     "global": 0
   },
   "digestSentDate": "2026-12-01",
-  "pushSubscriptions": [
-    {
-      "endpoint": "https://web.push.apple.com/QGNmVPoyKuSAcg2k1_p5SHplCa-8RoAU6DJ3Ev_IaK96WyZdHlwc4hd8qHNvk_5vq131gEVCktklKU6hGO_CQZIfbgu3RBZfmTpzwIeuyD7ny4H4NrJAdP_-y-vA1w7d3M_k8qq9Ob7d3FwPtG7CZTchx0_73mDpFfv81FfTfD8",
-      "keys": {
-        "p256dh": "BO6CfFZoaUi4VbzuLO3S2SQhJZETauaaLtjVnESXIawxmJXKjT8ijHzC2JJD-4r-tWVKhtGiajF6_4xGZZS4uok",
-        "auth": "ckAOEHVLxAeOZf2Y1ZZLcw"
-      },
-      "caregiver": "KEN"
-    }
-  ]
+  "pushSubscriptions": []
 }
