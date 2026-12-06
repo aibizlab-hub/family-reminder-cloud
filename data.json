@@ -91,22 +91,6 @@
       ]
     },
     {
-      "id": "rlux20261205ccinc",
-      "notified": false,
-      "caregiverNotified1d": false,
-      "caregiverNotified3h": false,
-      "name": "LUX 包車（兩架車・已接）",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "category": "work",
-      "caregiver": "KEN",
-      "caregivers": [
-        "KEN"
-      ],
-      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
-      "repeat": "none"
-    },
-    {
       "id": "rlux20261206ccinc",
       "notified": false,
       "caregiverNotified1d": false,
@@ -289,23 +273,6 @@
       "date": "2027-04-19",
       "time": "09:00",
       "note": "工作流程第8步：最終名單須於活動前3日交予梁傳道及常務委員會群組。活動 22/4。"
-    },
-    {
-      "id": "r20261205lukhingtau",
-      "notified": false,
-      "caregiverNotified1d": false,
-      "caregiverNotified3h": false,
-      "name": "陸慶濤面試/入學（仔）",
-      "date": "2026-12-05",
-      "time": "09:00",
-      "category": "special",
-      "caregiver": "KEN",
-      "caregivers": [
-        "KEN",
-        "EPPIE"
-      ],
-      "note": "來源：EPPIE WhatsApp 交帶。11/24 提「5/12 陸慶濤」、12/1 提「星期六仲要in陸慶濤」，小朋友當日要戴口罩（爸爸感冒）。地址：保良局陸慶濤小學，新界將軍澳寶林邨（電話 2701 0011，資料來源學校官網 plklht.edu.hk）。具體時間 EPPIE 無講，09:00 只作提醒佔位，待向 EPPIE 確認。",
-      "repeat": "none"
     }
   ],
   "birthdays": [
@@ -1561,11 +1528,44 @@
       "note": "",
       "repeat": "none",
       "archivedAt": "2026-12-03T06:21:44.545Z"
+    },
+    {
+      "id": "rlux20261205ccinc",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "name": "LUX 包車（兩架車・已接）",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "category": "work",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
+      "repeat": "none",
+      "archivedAt": "2026-12-06T00:33:24.076Z"
+    },
+    {
+      "id": "r20261205lukhingtau",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "name": "陸慶濤面試/入學（仔）",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "category": "special",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN",
+        "EPPIE"
+      ],
+      "note": "來源：EPPIE WhatsApp 交帶。11/24 提「5/12 陸慶濤」、12/1 提「星期六仲要in陸慶濤」，小朋友當日要戴口罩（爸爸感冒）。地址：保良局陸慶濤小學，新界將軍澳寶林邨（電話 2701 0011，資料來源學校官網 plklht.edu.hk）。具體時間 EPPIE 無講，09:00 只作提醒佔位，待向 EPPIE 確認。",
+      "repeat": "none",
+      "archivedAt": "2026-12-06T00:33:24.076Z"
     }
   ],
-  "_deletedIds": [
-    "r1792977565194e0k"
-  ],
+  "_deletedIds": [],
   "settings": {
     "dark_mode": false,
     "pre_day": true,
@@ -1604,22 +1604,7 @@
   },
   "pendingMessages": [],
   "_lastArchived": [
-    "r1787654750596lws"
-  ],
-  "notifyLedger": {},
-  "sendCaps": {
-    "date": "2026-12-06",
-    "perPhone": {},
-    "global": 0
-  },
-  "digestSentDate": "2026-12-06",
-  "pushSubscriptions": [
-    {
-      "endpoint": "https://web.push.apple.com/QLvXGdYeAeYM1mJRql-11tBAw0xwSgtE09tDJ4l2QHiVLnD-iOxTP_zdLUOo-XVaH-rbITjZRjWkTFmMd2hZHesW-Nm-6dESaSicfY7Ecf5s8KPCRtK5MF6oKrTFnUuKBqV_Ww9XO6lABnIu04hIFyAcoY-DSTeF3P0YD7-VCyw",
-      "keys": {
-        "p256dh": "BL5cSkFtC2FK-Bu5jwrc4Ag6W6V4SjFN32u8mfFh3mpzM31RAKUE6LeLGM75ff2QHE08b3axBnX4GYm5e8zn8UE",
-        "auth": "rJOLMWPFQ-uF7GmWyU1gIw"
-      }
-    }
+    "rlux20261205ccinc",
+    "r20261205lukhingtau"
   ]
 }
