@@ -91,22 +91,6 @@
       ]
     },
     {
-      "id": "rlux20261206ccinc",
-      "notified": false,
-      "caregiverNotified1d": false,
-      "caregiverNotified3h": false,
-      "name": "LUX 包車（兩架車・已接）",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "category": "work",
-      "caregiver": "KEN",
-      "caregivers": [
-        "KEN"
-      ],
-      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
-      "repeat": "none"
-    },
-    {
       "id": "rlux20261207ccinc",
       "notified": false,
       "caregiverNotified1d": false,
@@ -1563,6 +1547,23 @@
       "note": "來源：EPPIE WhatsApp 交帶。11/24 提「5/12 陸慶濤」、12/1 提「星期六仲要in陸慶濤」，小朋友當日要戴口罩（爸爸感冒）。地址：保良局陸慶濤小學，新界將軍澳寶林邨（電話 2701 0011，資料來源學校官網 plklht.edu.hk）。具體時間 EPPIE 無講，09:00 只作提醒佔位，待向 EPPIE 確認。",
       "repeat": "none",
       "archivedAt": "2026-12-06T00:33:24.076Z"
+    },
+    {
+      "id": "rlux20261206ccinc",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "name": "LUX 包車（兩架車・已接）",
+      "date": "2026-12-06",
+      "time": "10:00",
+      "category": "work",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
+      "repeat": "none",
+      "archivedAt": "2026-12-07T03:36:41.933Z"
     }
   ],
   "_deletedIds": [],
@@ -1604,14 +1605,6 @@
   },
   "pendingMessages": [],
   "_lastArchived": [
-    "rlux20261205ccinc",
-    "r20261205lukhingtau"
-  ],
-  "notifyLedger": {},
-  "digestSentDate": "2026-12-07",
-  "sendCaps": {
-    "date": "2026-12-07",
-    "perPhone": {},
-    "global": 0
-  }
+    "rlux20261206ccinc"
+  ]
 }
