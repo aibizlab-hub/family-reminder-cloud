@@ -1606,5 +1606,6 @@
   "pendingMessages": [],
   "_lastArchived": [
     "rlux20261206ccinc"
-  ]
+  ],
+  "notifyLedger": {}
 }
