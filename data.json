@@ -1609,5 +1609,11 @@
   "_lastArchived": [
     "rlux20261208ccinc"
   ],
-  "notifyLedger": {}
+  "notifyLedger": {},
+  "digestSentDate": "2026-12-09",
+  "sendCaps": {
+    "date": "2026-12-09",
+    "perPhone": {},
+    "global": 0
+  }
 }
