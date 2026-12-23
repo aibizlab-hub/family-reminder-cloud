@@ -91,38 +91,6 @@
       ]
     },
     {
-      "id": "rlux20261207ccinc",
-      "notified": false,
-      "caregiverNotified1d": false,
-      "caregiverNotified3h": false,
-      "name": "LUX 包車（兩架車・已接）",
-      "date": "2026-12-07",
-      "time": "10:00",
-      "category": "work",
-      "caregiver": "KEN",
-      "caregivers": [
-        "KEN"
-      ],
-      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
-      "repeat": "none"
-    },
-    {
-      "id": "rlux20261208ccinc",
-      "notified": false,
-      "caregiverNotified1d": false,
-      "caregiverNotified3h": false,
-      "name": "LUX 包車（兩架車・已接）",
-      "date": "2026-12-08",
-      "time": "10:00",
-      "category": "work",
-      "caregiver": "KEN",
-      "caregivers": [
-        "KEN"
-      ],
-      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
-      "repeat": "none"
-    },
-    {
       "category": "school",
       "caregiver": "KEN",
       "caregivers": [
@@ -1564,6 +1532,40 @@
       "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
       "repeat": "none",
       "archivedAt": "2026-12-07T03:36:41.933Z"
+    },
+    {
+      "id": "rlux20261207ccinc",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "name": "LUX 包車（兩架車・已接）",
+      "date": "2026-12-07",
+      "time": "10:00",
+      "category": "work",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
+      "repeat": "none",
+      "archivedAt": "2026-12-08T07:19:55.523Z"
+    },
+    {
+      "id": "rlux20261208ccinc",
+      "notified": false,
+      "caregiverNotified1d": false,
+      "caregiverNotified3h": false,
+      "name": "LUX 包車（兩架車・已接）",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "category": "work",
+      "caregiver": "KEN",
+      "caregivers": [
+        "KEN"
+      ],
+      "note": "10:00–02:00（一日16小時）・兩架車。KEN 11/30 00:39 覆「做」確認接單。來源：LUX 監察。",
+      "repeat": "none",
+      "archivedAt": "2026-12-09T01:53:56.808Z"
     }
   ],
   "_deletedIds": [],
@@ -1605,12 +1607,12 @@
   },
   "pendingMessages": [],
   "_lastArchived": [
-    "rlux20261206ccinc"
+    "rlux20261208ccinc"
   ],
   "notifyLedger": {},
-  "digestSentDate": "2026-12-07",
+  "digestSentDate": "2026-12-23",
   "sendCaps": {
-    "date": "2026-12-08",
+    "date": "2026-12-23",
     "perPhone": {},
     "global": 0
   }
