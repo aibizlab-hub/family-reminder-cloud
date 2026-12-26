@@ -1610,9 +1610,9 @@
     "rlux20261208ccinc"
   ],
   "notifyLedger": {},
-  "digestSentDate": "2026-12-12",
+  "digestSentDate": "2026-12-26",
   "sendCaps": {
-    "date": "2026-12-12",
+    "date": "2026-12-26",
     "perPhone": {},
     "global": 0
   }
